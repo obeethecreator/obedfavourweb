@@ -1,0 +1,28 @@
+{{- /* Case study structured data (2026-12-10). Used by pages with caseStudy = true; video details come from the [video] front matter table and files in the page bundle. */ -}}
+{{- $p := . -}}
+{{- $img := "" -}}
+{{- with $p.Resources.GetMatch "*featured*" }}{{ $img = .Permalink }}{{ end -}}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "CreativeWork"
+  "@id" (printf "%s#casestudy" $p.Permalink)
+  "name" $p.Title
+  "headline" $p.Title
+  "description" $p.Description
+  "url" $p.Permalink
+  "datePublished" ($p.Date.Format "2006-01-02")
+  "dateModified" ($p.Lastmod.Format "2006-01-02")
+  "inLanguage" "en"
+  "genre" "Case study"
+  "keywords" (delimit $p.Params.tags ", ")
+  "author" (dict "@id" "https://www.obedfavour.com/#person")
+  "creator" (dict "@id" "https://www.obedfavour.com/#person")
+-}}
+{{- with $img }}{{ $ld = merge $ld (dict "image" .) }}{{ end -}}
+{{- with $p.Params.video -}}
+  {{- $v := dict "@type" "VideoObject" "name" .name "description" .description "uploadDate" ($p.Date.Format "2006-01-02T15:04:05-07:00") "duration" .duration "width" .width "height" .height -}}
+  {{- with $p.Resources.Get .mp4 }}{{ $v = merge $v (dict "contentUrl" .Permalink "encodingFormat" "video/mp4") }}{{ end -}}
+  {{- with $p.Resources.Get .poster }}{{ $v = merge $v (dict "thumbnailUrl" .Permalink) }}{{ end -}}
+  {{- $ld = merge $ld (dict "video" $v) -}}
+{{- end }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>

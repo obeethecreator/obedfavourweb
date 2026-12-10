@@ -119,10 +119,31 @@
       <span style="font-size: 0.725rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent-text);">Why Trust This</span>
       <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin: 0.5rem 0 0.75rem;">I Run My Own Business on the Systems I Sell</h3>
       <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65; margin: 0;">
-        My LinkedIn posting agent publishes Monday to Saturday behind an automated voice check. My blog runs on a weekly production pipeline with a human approval gate. Every build is documented with its bugs, not just its wins. Before automation, I was a growth marketer: I grew Great Grace TV's YouTube channel from 3,000 to 67,000+ subscribers and built the community behind Ayoken's $1.4M pre-seed raise.
+        My LinkedIn posting agent publishes Monday to Saturday behind an automated voice check. My blog runs on a weekly production pipeline with a human approval gate. Every build is documented with its bugs, not just its wins. Today I work as a DevOps and AI automation architect. Before automation, I was a growth marketer: I grew Great Grace TV's YouTube channel from 3,000 to 67,000+ subscribers and built the community behind Ayoken's $1.4M pre-seed raise.
       </p>
       <p style="margin: 1rem 0 0;"><a href="/portfolio/" style="color: var(--accent-text); font-weight: 600; text-decoration: none;">See the live systems and case studies &#8594;</a></p>
     </div>
+  </section>
+
+  <!-- Selected work (2026-12-10) -->
+  <section style="padding: 0 0 4.5rem;">
+    <div style="text-align: center; margin-bottom: 2.5rem;">
+      <span style="font-size: 0.725rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent-text);">Selected Work</span>
+      <h2 style="font-size: clamp(1.85rem, 3.5vw, 2.4rem); font-weight: 800; color: var(--text-primary); margin-top: 0.4rem; letter-spacing: -0.02em;">Built End to End</h2>
+    </div>
+    {{ with site.GetPage "/posts/ledgerline-case-study" }}
+    <a href="{{ .RelPermalink }}" class="tech-card work-card">
+      {{ with .Resources.Get "ledgerline-01-dashboard.webp" }}{{ $t := .Resize "800x webp q80" }}{{ $t2 := .Resize "1200x webp q80" }}
+      <img src="{{ $t.RelPermalink }}" srcset="{{ $t.RelPermalink }} 800w, {{ $t2.RelPermalink }} 1200w" sizes="(max-width: 767px) 92vw, 560px" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="work-card-img">
+      {{ end }}
+      <span class="work-card-body">
+        <span class="work-card-kicker">Case study · sample data</span>
+        <span class="work-card-title">Ledgerline: a trading journal that enforces your rules</span>
+        <span class="work-card-text">Rules checked at the moment a trade is logged, a web dashboard and a Telegram bot on one record, self hosted n8n behind Cloudflare Tunnel and Access.</span>
+        <span class="work-card-link">Read the case study &#8594;</span>
+      </span>
+    </a>
+    {{ end }}
   </section>
 
   <!-- From the Blog -->

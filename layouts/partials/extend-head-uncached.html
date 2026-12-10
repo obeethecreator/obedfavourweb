@@ -18,3 +18,8 @@
 }
 </script>
 {{ end }}
+{{- /* Case study pages (caseStudy = true): structured data, and an early fetch of the video poster, which is the largest visible image */ -}}
+{{ if .Params.caseStudy }}
+{{ partial "case-study-jsonld.html" . }}
+{{ with .Params.preloadPoster }}{{ with $.Resources.Get . }}<link rel="preload" as="image" href="{{ .RelPermalink }}" fetchpriority="high">{{ end }}{{ end }}
+{{ end }}

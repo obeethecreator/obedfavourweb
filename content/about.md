@@ -14,7 +14,7 @@ Most agencies I talk to have the same squeeze. Rates have barely moved. Clients 
 
 ## How I got here
 
-My name is Obed Favour Chukwuemeka. I started as a growth marketer, and that still shapes how I build.
+My name is Obed Favour Chukwuemeka. I started as a growth marketer, and today I work as a DevOps and AI automation architect. The growth work still shapes how I build.
 
 As Social Media Growth Marketer at **Great Grace TV**, I grew the channel from 3,000 to 67,000+ subscribers, with 10M+ lifetime views and 73M+ impressions. At **Ayoken**, a Web3 NFT marketplace, I built the Discord and Telegram communities from scratch and ran the community-led acquisition that contributed to a **$1.4M pre-seed raise**.
 
@@ -38,6 +38,7 @@ That is what I now build for agencies.
 
 - Growth marketing: YouTube growth at Great Grace TV, community-led growth at Ayoken, lean Meta Ads campaigns
 - AI automation: n8n, Cloudflare Workers, Notion and Telegram integrations, LLM workflows, LinkedIn and content systems
+- DevOps and AI automation architecture: self hosted n8n in Docker, Cloudflare Tunnel and Access, versioned releases with backups and rollbacks. Selected work: [Ledgerline, a trading journal that enforces your rules](/posts/ledgerline-case-study/)
 - Reference build: a Reputation and Feedback Intelligence Engine, built end to end in n8n and tested live, that scores customer feedback, drafts replies and alerts branch managers
 - TS Academy (Hajime cohort)
 - Certifications in SEO, content marketing, email marketing, Google Analytics and Google Digital Marketing Fundamentals
