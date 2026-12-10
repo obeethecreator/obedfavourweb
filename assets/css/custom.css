@@ -758,3 +758,76 @@ body.max-w-7xl {
 .work-card-text { font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); }
 .work-card-link { font-weight: 600; color: var(--accent-text); }
 @media (max-width: 767px) { .tech-card.work-card { grid-template-columns: 1fr; gap: 1rem; } .work-card-title { font-size: 1.15rem; } }
+
+/* ==========================================================================
+   Portfolio write-up buttons (2026-12-10)
+   Colours: the site's own accent pair (#0071e3 -> #7928ca, as --btn-primary-bg and --accent-secondary)
+   shaded 15% so white text stays at 6.1:1 or better, and at 4.65:1 or better under the sheen's peak.
+   Only transform, opacity and box-shadow animate.
+   ========================================================================== */
+.pf-card { display: flex; flex-direction: column; }
+.pf-card > .pf-title { margin-bottom: 0; }          /* flex items do not collapse margins; keeps the old spacing */
+.pf-card > .pf-diagram { margin-bottom: 0; }
+.pf-cta-row { margin-top: auto; padding-top: 1.1rem; }
+.pf-cta {
+  --cta-glow: rgba(0, 113, 227, 0.45);
+  position: relative; overflow: hidden; isolation: isolate;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 0 22px; border-radius: 12px;
+  background: linear-gradient(100deg, #0060c1 0%, #6722ac 100%);
+  color: #fff !important; text-decoration: none !important;
+  font-size: 1rem; font-weight: 650; line-height: 1.2; letter-spacing: 0.01em;
+  box-shadow: 0 0 0 0 var(--cta-glow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  animation: pf-cta-pulse 2.8s ease-in-out infinite;
+}
+.pf-cta::after {                                       /* slow light sheen */
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(100deg, transparent 38%, rgba(255, 255, 255, 0.14) 50%, transparent 62%);
+  transform: translateX(-120%);
+  animation: pf-cta-sheen 5s ease-in-out 1.2s infinite;
+}
+.pf-cta-arrow { flex: none; width: 20px; height: 20px; transition: transform 0.2s ease; }
+@keyframes pf-cta-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 113, 227, 0.0), 0 2px 10px rgba(103, 34, 172, 0.18); }
+  50%      { box-shadow: 0 0 0 6px rgba(0, 113, 227, 0.16), 0 4px 18px rgba(103, 34, 172, 0.30); }
+}
+@keyframes pf-cta-sheen { 0% { transform: translateX(-120%); } 24%, 100% { transform: translateX(120%); } }
+@keyframes pf-cta-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+/* entrance: only when the script has run (no script = buttons simply show) */
+html.cta-js .pf-cta { opacity: 0; }
+html.cta-js .pf-cta.is-in {
+  opacity: 1;
+  animation: pf-cta-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) var(--cta-d, 0ms) backwards,
+             pf-cta-pulse 2.8s ease-in-out calc(var(--cta-d, 0ms) + 0.5s) infinite;
+}
+/* hover and keyboard focus: lift, darker colour, stronger glow, arrow nudge, idle pulse paused */
+html .pf-cta.pf-cta:is(:hover, :focus-visible),
+html .work-card:is(:hover, :focus-visible) .pf-cta.pf-cta {
+  animation: none; opacity: 1;
+  transform: translateY(-2px);
+  background: linear-gradient(100deg, #004f9f 0%, #551c8d 100%);
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.22), 0 8px 24px rgba(103, 34, 172, 0.40);
+}
+.pf-cta:is(:hover, :focus-visible) .pf-cta-arrow,
+.work-card:is(:hover, :focus-visible) .pf-cta-arrow { transform: translateX(4px); }
+.pf-cta:focus-visible, .tech-card.work-card:focus-visible { outline: 3px solid var(--accent-text); outline-offset: 3px; }
+.pf-cta:focus:not(:focus-visible) { outline: none; }
+/* tab in the background: stop the loops */
+html.cta-hidden .pf-cta, html.cta-hidden .pf-cta::after { animation-play-state: paused !important; }
+.pf-soon { display: inline-flex; align-items: center; min-height: 48px; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary); font-style: italic; }
+.work-card .pf-cta { align-self: flex-start; }
+@media (max-width: 767px) {
+  .pf-cta { display: flex; width: 100%; }
+  .work-card .pf-cta { align-self: stretch; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-cta, .pf-cta::after, html.cta-js .pf-cta.is-in { animation: none !important; }
+  .pf-cta::after { display: none; }
+  html.cta-js .pf-cta { opacity: 1; }
+  html .pf-cta.pf-cta:is(:hover, :focus-visible), html .work-card:is(:hover, :focus-visible) .pf-cta.pf-cta { transform: none; }
+  .pf-cta, .pf-cta-arrow { transition: none; }
+  .pf-cta:is(:hover, :focus-visible) .pf-cta-arrow, .work-card:is(:hover, :focus-visible) .pf-cta-arrow { transform: none; }
+}
+/* Card images wider than their card: reserve the space before load (width:auto above ignores the width attribute, which shifted the first card) */
+.prose .pf-shot img.pf-fill { width: 100% !important; }
