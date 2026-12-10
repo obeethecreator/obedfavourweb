@@ -24,12 +24,12 @@ Most businesses lose money in the same few places: leads that go cold, work done
 
 <div class="pf-grid">
 <div class="pf-card pf-wide">
-<figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
+<figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom pf-fill" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
 <div class="pf-title">Ledgerline: a trading journal that enforces your rules <span class="pf-tag">Case study</span></div>
 <div class="pf-line"><strong>The problem:</strong> Traders cannot prove they followed their process. Journals can be edited quietly, and nothing checks the rules when a trade is logged.</div>
 <div class="pf-line"><strong>What I built:</strong> Per account rules checked at the moment of logging, a worldwide instrument library, and a web dashboard plus a Telegram bot writing to one record.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets as the system of record, OpenAI for plain language parsing, versioned rules and tagged releases with backups.</div>
-<div class="pf-line"><a href="/posts/ledgerline-case-study/">Read the case study →</a></div>
+<div class="pf-cta-row"><a class="pf-cta" href="/posts/ledgerline-case-study/" aria-label="Read the case study: Ledgerline">Read the case study<svg class="pf-cta-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </div>
 
 <div class="pf-card pf-wide">
@@ -43,6 +43,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> Posting on LinkedIn works until you get busy. Then the habit breaks, and the momentum goes with it.</div>
 <div class="pf-line"><strong>What I built:</strong> A system that prepares a post for me twice a day, Monday to Saturday. It asks me for a topic, researches it and writes the draft in my voice. Then it checks that draft against my voice automatically, and the version that passes lands in my Telegram for a yes or no.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> An n8n workflow with an AI voice checker that retries up to 5 times per slot. A late slot guard skips any post that fires more than 45 minutes late, so a stale post never goes out at the wrong hour. Nothing reaches LinkedIn until I tap Approve.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 
 <div class="pf-card">
@@ -51,7 +52,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> Good ideas show up in the middle of the day and are gone by the time you sit down to write.</div>
 <div class="pf-line"><strong>What I built:</strong> A Telegram bot. I send it a thought, a photo or a voice note. It researches the idea, drafts a post in my voice and revises it until I am happy.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> It cannot publish by accident. Posting needs a final "this cannot be undone" confirmation in Telegram.</div>
-<div class="pf-line"><a href="/posts/linkedin-ai-posting-agent-case-study/">Read how I built it →</a></div>
+<div class="pf-cta-row"><a class="pf-cta" href="/posts/linkedin-ai-posting-agent-case-study/" aria-label="Read the case study: LinkedIn AI Posting Agent">Read the case study<svg class="pf-cta-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </div>
 
 <div class="pf-card">
@@ -60,6 +61,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> Finding something worth saying can eat an hour of reading before you write a word.</div>
 <div class="pf-line"><strong>What I built:</strong> It pulls fresh news and search trends on a topic, has AI score every item, and hands the writing step only the best sources, with real names and links.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> Google News and Google Trends go in, up to 20 items get scored and the top 6 are kept. Any source without a real publication name is dropped, so nothing is credited to "Markets" or a bare web address.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 
 <div class="pf-card pf-wide">
@@ -104,6 +106,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> An enquiry that sits in an inbox goes cold. Copying it into a CRM by hand means some never make it.</div>
 <div class="pf-line"><strong>What I built:</strong> When someone fills in the intro call form on this site, a row is created in my Notion pipeline, scored and routed to its next step, and I get a Telegram ping. It runs around the clock, off my own machine.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> The form posts to a Cloudflare Worker, which checks for spam and maps the fields. Every enquiry lands with Source set to Website and Stage set to New. A honeypot, a hidden field only bots fill in, turns spam away before it reaches the pipeline.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 
 <div class="pf-card">
@@ -112,6 +115,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> Automations fail quietly. You find out a week later, after the damage is done.</div>
 <div class="pf-line"><strong>What I built:</strong> A shared safety net. When any run fails, I get a Telegram message straight away.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> One shared n8n error workflow. The alert names the workflow, the exact step, the error and the run ID, so I can fix it without hunting. It is wired into the LinkedIn Autopilot.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 
 <div class="pf-card">
@@ -119,6 +123,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> Publishing every week means research, drafting, formatting and checks, and an AI draft can go live without anyone reading it.</div>
 <div class="pf-line"><strong>What I built:</strong> A weekly run that researches keywords, drafts the article, formats it to the site template and runs a full build of the site.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> Nothing publishes until I approve the article by name. The gate exists because an early version published unreviewed, so I fixed it by design, not by promising to be careful.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 
 
@@ -138,6 +143,7 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-line"><strong>The problem:</strong> A business with many locations hears about an unhappy customer too late, and replies come back slow and inconsistent.</div>
 <div class="pf-line"><strong>What I built:</strong> Every customer reply is read by AI and scored for mood, seriousness and how sure the AI is. Fixed rules then send it down one of four paths: ready to post, private follow up, escalate, or hand to a human when the AI is not confident. Unhappy customers get a personal draft reply for staff to approve.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> Escalations alert the branch manager by email and Telegram. A draft is never sent to a customer automatically. It passed a live end to end test, 5 out of 5.</div>
+<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
 </div>
 </div>
 

@@ -1,1 +1,22 @@
 {{ partial "shot-lightbox.html" . }}
+{{- /* Write-up buttons (2026-12-10): fade up as each card enters the view, 80 ms apart; loops pause while the tab is hidden. No motion when reduced motion is set. */ -}}
+<script>
+(function () {
+  var btns = document.querySelectorAll(".pf-cta");
+  if (!btns.length) return;
+  var root = document.documentElement;
+  document.addEventListener("visibilitychange", function () { root.classList.toggle("cta-hidden", document.hidden); });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  root.classList.add("cta-js");
+  var io = new IntersectionObserver(function (entries) {
+    var k = 0;
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.style.setProperty("--cta-d", (k++ * 80) + "ms");
+      e.target.classList.add("is-in");
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.2 });
+  btns.forEach(function (b) { io.observe(b); });
+})();
+</script>
