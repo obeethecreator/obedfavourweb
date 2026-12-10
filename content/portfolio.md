@@ -24,6 +24,15 @@ Most businesses lose money in the same few places: leads that go cold, work done
 
 <div class="pf-grid">
 <div class="pf-card pf-wide">
+<figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
+<div class="pf-title">Ledgerline: a rule-enforced trading journal, built end to end <span class="pf-tag">Case study</span></div>
+<div class="pf-line"><strong>The problem:</strong> Traders cannot prove they followed their process. Journals can be edited quietly, and nothing checks the rules when a trade is logged.</div>
+<div class="pf-line"><strong>What I built:</strong> Per account rules checked at the moment of logging, a worldwide instrument library, and a web dashboard plus a Telegram bot writing to one record.</div>
+<div class="pf-line pf-proof"><strong>Under the hood:</strong> Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets as the system of record, OpenAI for plain language parsing, versioned rules and tagged releases with backups.</div>
+<div class="pf-line"><a href="/posts/ledgerline-case-study/">Read the case study →</a></div>
+</div>
+
+<div class="pf-card pf-wide">
 <div class="pf-thumbs">
 <figure class="pf-shot"><img src="/portfolio/trade-desk/trade-desk-overview.jpg" width="1400" height="875" alt="Trade Desk dashboard: account switcher, equity curve and key stats" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Overview</figcaption></figure>
 <figure class="pf-shot"><img src="/portfolio/trade-desk/trade-desk-calendar.jpg" width="1400" height="851" alt="Trade Desk P&L calendar showing each trading day's result" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>P&amp;L calendar</figcaption></figure>
