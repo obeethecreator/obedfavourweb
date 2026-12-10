@@ -1,7 +1,8 @@
 +++
-title = "Ledgerline: a rule-enforced trading journal, built end to end"
+title = "Ledgerline: a trading journal that enforces your rules"
 date = 2026-12-10T12:00:00+01:00
 draft = false
+aliases = ["/posts/trade-desk-case-study/"]
 description = "Case study: a trading journal that checks each trade against the account's own rules at the moment it is logged. Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets, a Telegram bot and OpenAI. Architecture, DevOps decisions and sample data."
 summary = "A trading journal that checks each trade against the account's own rules at the moment it is logged, with a web dashboard and a Telegram bot on one record. Architecture and DevOps decisions, with sample data."
 tags = ["n8n", "devops", "automation", "telegram", "cloudflare", "google-sheets", "openai", "case-study"]

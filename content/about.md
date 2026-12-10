@@ -38,7 +38,7 @@ That is what I now build for agencies.
 
 - Growth marketing: YouTube growth at Great Grace TV, community-led growth at Ayoken, lean Meta Ads campaigns
 - AI automation: n8n, Cloudflare Workers, Notion and Telegram integrations, LLM workflows, LinkedIn and content systems
-- DevOps and AI automation architecture: self hosted n8n in Docker, Cloudflare Tunnel and Access, versioned releases with backups and rollbacks. Selected work: [Ledgerline, a rule-enforced trading journal built end to end](/posts/ledgerline-case-study/)
+- DevOps and AI automation architecture: self hosted n8n in Docker, Cloudflare Tunnel and Access, versioned releases with backups and rollbacks. Selected work: [Ledgerline, a trading journal that enforces your rules](/posts/ledgerline-case-study/)
 - Reference build: a Reputation and Feedback Intelligence Engine, built end to end in n8n and tested live, that scores customer feedback, drafts replies and alerts branch managers
 - TS Academy (Hajime cohort)
 - Certifications in SEO, content marketing, email marketing, Google Analytics and Google Digital Marketing Fundamentals

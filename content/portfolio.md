@@ -11,7 +11,7 @@ showEdit: false
 
 <div style="text-align:center;margin:2rem 0;">
 <div style="font-size:2.2rem;font-weight:700;margin-bottom:0.5rem;">Systems I run, not slides.</div>
-<p style="font-size:1.05rem;opacity:0.8;max-width:600px;margin:0 auto;">Every build below is real and running. The workflow screenshots come from my own n8n. The Trade Desk uses demo data, so my real results stay private. Where something is a reference build and not client work, it says so.</p>
+<p style="font-size:1.05rem;opacity:0.8;max-width:600px;margin:0 auto;">Every build below is real and running. The workflow screenshots come from my own n8n. Ledgerline uses sample data, so my real results stay private. Where something is a reference build and not client work, it says so.</p>
 </div>
 
 <div style="text-align:center;margin:1.5rem 0 2.5rem;">
@@ -25,28 +25,11 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <div class="pf-grid">
 <div class="pf-card pf-wide">
 <figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
-<div class="pf-title">Ledgerline: a rule-enforced trading journal, built end to end <span class="pf-tag">Case study</span></div>
+<div class="pf-title">Ledgerline: a trading journal that enforces your rules <span class="pf-tag">Case study</span></div>
 <div class="pf-line"><strong>The problem:</strong> Traders cannot prove they followed their process. Journals can be edited quietly, and nothing checks the rules when a trade is logged.</div>
 <div class="pf-line"><strong>What I built:</strong> Per account rules checked at the moment of logging, a worldwide instrument library, and a web dashboard plus a Telegram bot writing to one record.</div>
 <div class="pf-line pf-proof"><strong>Under the hood:</strong> Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets as the system of record, OpenAI for plain language parsing, versioned rules and tagged releases with backups.</div>
 <div class="pf-line"><a href="/posts/ledgerline-case-study/">Read the case study →</a></div>
-</div>
-
-<div class="pf-card pf-wide">
-<div class="pf-thumbs">
-<figure class="pf-shot"><img src="/portfolio/trade-desk/trade-desk-overview.jpg" width="1400" height="875" alt="Trade Desk dashboard: account switcher, equity curve and key stats" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Overview</figcaption></figure>
-<figure class="pf-shot"><img src="/portfolio/trade-desk/trade-desk-calendar.jpg" width="1400" height="851" alt="Trade Desk P&L calendar showing each trading day's result" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>P&amp;L calendar</figcaption></figure>
-<figure class="pf-shot"><img src="/portfolio/trade-desk/trade-desk-performance.jpg" width="1400" height="1047" alt="Trade Desk performance metrics: expectancy, profit factor, drawdown and monthly table" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Performance metrics</figcaption></figure>
-</div>
-<div class="pf-thumbs">
-<figure class="pf-shot pf-video"><video controls muted playsinline preload="none" poster="/portfolio/trade-desk/tour-poster.jpg" width="1280" height="720" style="width:100%;height:auto;border-radius:8px;"><source src="/portfolio/trade-desk/tour.mp4" type="video/mp4"></video><figcaption>30 second tour (demo data)</figcaption></figure>
-<figure class="pf-shot pf-video"><video controls muted playsinline preload="none" poster="/portfolio/trade-desk/log-poster.jpg" width="1280" height="900" style="width:100%;height:auto;border-radius:8px;"><source src="/portfolio/trade-desk/log.mp4" type="video/mp4"></video><figcaption>Logging a trade from the form</figcaption></figure>
-</div>
-<div class="pf-title">Trade Desk: a private dashboard that turns a spreadsheet into answers</div>
-<div class="pf-line"><strong>The problem:</strong> A trader's results sit in a spreadsheet, and the numbers that matter are slow to find and easy to get wrong. Think daily profit and loss, drawdown (how far an account has fallen from its peak) and expectancy (what an average trade earns).</div>
-<div class="pf-line"><strong>What I built:</strong> A private dashboard with a prop firm style profit and loss calendar and the performance numbers a professional investor would ask for. I can log a trade from the dashboard or a Telegram bot. It works for any account: demo, evaluation, funded, live or failed.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> n8n reads the journal in Google Sheets. A publish script recalculates every figure and cross checks it against the sheet, and a failed check blocks the update. The page sits behind a Cloudflare Access login. The logging endpoint verifies that login, limits request rates, blocks duplicates and refuses closed accounts. Screenshots and videos use demo data, not my real results.</div>
-<div class="pf-line"><a href="/posts/trade-desk-case-study/">Read how I built it →</a></div>
 </div>
 
 <div class="pf-card pf-wide">
