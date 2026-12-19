@@ -1,8 +1,11 @@
-{{- /* Override of Blowfish footer.html. Uses the project's .site-container, mirrors the primary nav, shows YouTube/LinkedIn/X as 40px icon buttons and copyright; the Hugo/Blowfish credit is dropped. Zoom script and extend-footer hook kept from the theme. */ -}}
+{{- /* Override of Blowfish footer.html. Uses the project's .site-container, mirrors the primary nav, then adds the [[footer]] menu extras (Books and guides), shows YouTube/LinkedIn/X as 40px icon buttons and copyright; the Hugo/Blowfish credit is dropped. Zoom script and extend-footer hook kept from the theme. */ -}}
 <footer id="site-footer" class="site-footer print:hidden">
   <div class="site-footer-top">
     <nav class="site-footer-nav" aria-label="Footer">
       {{ range .Site.Menus.main }}
+        <a href="{{ .URL }}" class="site-footer-link">{{ .Name | markdownify }}</a>
+      {{ end }}
+      {{ range .Site.Menus.footer }}
         <a href="{{ .URL }}" class="site-footer-link">{{ .Name | markdownify }}</a>
       {{ end }}
     </nav>

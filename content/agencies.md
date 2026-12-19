@@ -12,9 +12,9 @@ description = "AI delivery systems for marketing agencies with 5 to 30 staff: an
 +++
 
 <div style="text-align:center;margin:1rem 0 2.5rem;">
-  <p style="font-size:1.15rem;line-height:1.65;max-width:640px;margin:0 auto;opacity:0.85;">You run a marketing agency with 5 to 30 people. Your rates have barely moved, your clients expect more every quarter, and the owner is still the only real salesperson. I build the AI systems that take the repeatable work off your team, so the same people serve more clients at a better margin.</p>
+  <p style="font-size:1.15rem;line-height:1.65;max-width:640px;margin:0 auto;opacity:0.85;">You run a marketing agency with 5 to 30 people. Rates have barely moved, clients want more every quarter, and the owner is still the only real salesperson. I build AI systems that take the repeating work off your team, so the same people can serve more clients and keep more of each fee.</p>
   <div style="margin-top:1.75rem;">
-    <a href="#call" class="btn btn-primary">Book a 30-Minute Intro Call</a>
+    <a href="#call" class="btn btn-primary">Book an intro call</a>
   </div>
 </div>
 
@@ -22,7 +22,7 @@ description = "AI delivery systems for marketing agencies with 5 to 30 staff: an
 
 - Marketing, creative or content agencies selling SEO, social, content or paid work on retainer
 - Agencies with 5 to 30 staff, plus founders and small teams (solo founders included) who want the same systems for their own business
-- Your team already uses AI tools, but it isn't built into how you deliver
+- Your team already uses AI tools, but they are not part of how the work gets done
 - You want more margin or more capacity, not another tool subscription
 
 **Probably not a fit:** anyone looking for a one-off $50 workflow.
@@ -33,7 +33,7 @@ description = "AI delivery systems for marketing agencies with 5 to 30 staff: an
 
 ### Owner Pipeline System
 
-A voice-trained LinkedIn engine for the agency owner. It researches topics your buyers care about, drafts in your voice, and waits for your approval before anything goes live. It is the same system that posts for me Monday to Saturday.
+A LinkedIn system for the agency owner, trained on your own writing. It researches topics your buyers care about, drafts in your voice, and waits for your approval before anything goes live. It is the same system that posts for me Monday to Saturday.
 
 **Best first project** if new business depends on you finding time to post.
 
@@ -70,7 +70,7 @@ Monitoring, error alerts, fixes, and one improvement every month. Systems drift 
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">Step 2</div>
     <div style="font-size:1.15rem;font-weight:700;margin:0.35rem 0;">Build Sprint</div>
-    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">Fixed scope, fixed price, two to three weeks, one success metric agreed up front. <strong>From $1,500.</strong></div>
+    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">A fixed job at a fixed price, built in two to three weeks, with one goal agreed up front. <strong>From $1,500.</strong></div>
   </div>
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">Step 3</div>
@@ -143,3 +143,5 @@ Tell me a little about your agency and I'll reply within one working day with ti
 </form>
 
 Prefer email? Write to **hello@obedfavour.com**.
+
+<p class="track-else">Looking for something else? Want more of the right people to find you on YouTube? <a href="/youtube/">See YouTube Growth</a>.</p>

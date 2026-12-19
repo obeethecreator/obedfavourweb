@@ -2,6 +2,11 @@
 title = "Digital Products"
 date = '2026-05-16T14:09:27+01:00'
 draft = false
+showDate = false
+showReadingTime = false
+showWordCount = false
+showAuthor = false
+showPagination = false
 slug = "products"
 # /guide/ was the From Zero to Live landing page (deleted 2026-06-17, 5aebf9f);
 # old posts may still link to it. Redirect to the current product list.
@@ -20,7 +25,7 @@ description = "Tools and systems built from real client work — starting with t
 <a href="/youtube-customers/" style="text-decoration:none;display:block;margin-bottom:2.5rem;">
   <div class="card-hover" style="background:linear-gradient(135deg,#0A1628 0%,#16263d 100%);border:1px solid rgba(255,77,46,0.4);border-radius:16px;padding:2.5rem;position:relative;overflow:hidden;">
     <div style="position:absolute;top:0;left:0;right:0;height:4px;background:#FF4D2E;"></div>
-    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#FFB020;margin-bottom:12px;font-weight:700;">Available Now</div>
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#FFB020;margin-bottom:12px;font-weight:700;">Available Now</div>
     <div style="font-size:1.6rem;font-weight:700;margin-bottom:10px;line-height:1.25;color:#ffffff;">Built the Product. Now Get Customers.</div>
     <div style="font-size:0.95rem;opacity:0.85;line-height:1.7;margin-bottom:1.5rem;color:#A8C4E8;max-width:640px;">The founder's guide to turning YouTube into a customer-acquisition channel, without paid ads. The full AQCE System: attract the right buyers, qualify them, convert attention into revenue, and build an engine that compounds.</div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.5rem;">
@@ -34,7 +39,7 @@ description = "Tools and systems built from real client work — starting with t
 <a href="/obee/guide/" style="text-decoration:none;display:block;margin-bottom:2.5rem;">
   <div class="card-hover" style="background:linear-gradient(135deg,#0A1628 0%,#16263d 100%);border:1px solid rgba(255,77,46,0.4);border-radius:16px;padding:2.5rem;position:relative;overflow:hidden;">
     <div style="position:absolute;top:0;left:0;right:0;height:4px;background:#FF4D2E;"></div>
-    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#FFB020;margin-bottom:12px;font-weight:700;">Available Now</div>
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#FFB020;margin-bottom:12px;font-weight:700;">Available Now</div>
     <div style="font-size:1.6rem;font-weight:700;margin-bottom:10px;line-height:1.25;color:#ffffff;">Build Your Own AI LinkedIn Posting Agent</div>
     <div style="font-size:0.95rem;opacity:0.85;line-height:1.7;margin-bottom:1.5rem;color:#A8C4E8;max-width:640px;">The step-by-step guide to building your own self-hosted AI agent that researches, writes, and posts to LinkedIn for you — no coding required. Just $5.</div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.5rem;">
@@ -49,7 +54,7 @@ description = "Tools and systems built from real client work — starting with t
 
   <div class="card-hover" style="background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.2);border-radius:16px;padding:2rem;position:relative;">
     <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#3b82f6,#8b5cf6);border-radius:16px 16px 0 0;"></div>
-    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#3b82f6;margin-bottom:12px;">Coming Soon</div>
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#3b82f6;margin-bottom:12px;">Coming Soon</div>
     <div style="font-size:1.2rem;font-weight:700;margin-bottom:10px;line-height:1.3;">The AI Marketing Playbook 2026</div>
     <div style="font-size:0.9rem;opacity:0.7;line-height:1.7;margin-bottom:1.5rem;">7 AI tools + 10 proven prompts I use every week to save 10+ hours and turn one work session into a week of content. Step-by-step workflows, real examples, zero fluff.</div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.5rem;">
@@ -62,7 +67,7 @@ description = "Tools and systems built from real client work — starting with t
 
   <div class="card-hover" style="background:rgba(139,92,246,0.06);border:1px solid rgba(139,92,246,0.2);border-radius:16px;padding:2rem;position:relative;">
     <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#8b5cf6,#ec4899);border-radius:16px 16px 0 0;"></div>
-    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#8b5cf6;margin-bottom:12px;">Coming Soon</div>
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#8b5cf6;margin-bottom:12px;">Coming Soon</div>
     <div style="font-size:1.2rem;font-weight:700;margin-bottom:10px;line-height:1.3;">The Content System Starter Kit</div>
     <div style="font-size:0.9rem;opacity:0.7;line-height:1.7;margin-bottom:1.5rem;">The exact content framework, Notion templates, and repurposing workflows I use to turn one piece of content into a week of posts across every platform.</div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.5rem;">
@@ -75,7 +80,7 @@ description = "Tools and systems built from real client work — starting with t
 
   <div class="card-hover" style="background:rgba(236,72,153,0.06);border:1px solid rgba(236,72,153,0.2);border-radius:16px;padding:2rem;position:relative;">
     <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#ec4899,#f59e0b);border-radius:16px 16px 0 0;"></div>
-    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#ec4899;margin-bottom:12px;">Coming Soon</div>
+    <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#ec4899;margin-bottom:12px;">Coming Soon</div>
     <div style="font-size:1.2rem;font-weight:700;margin-bottom:10px;line-height:1.3;">Meta Ads Swipe File</div>
     <div style="font-size:0.9rem;opacity:0.7;line-height:1.7;margin-bottom:1.5rem;">30 proven ad copy frameworks and creative hooks from campaigns that achieved $0.01 CPC. Plug in your brand, launch your campaign.</div>
     <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.5rem;">
