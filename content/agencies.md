@@ -25,7 +25,7 @@ description = "Book a free intro call about AI systems for agencies with 5 to 30
 - Your team already uses AI tools, but they are not part of how the work gets done
 - You want more margin or more capacity, not another tool subscription
 
-**Probably not a fit:** anyone looking for a one-off $50 workflow.
+**Probably not a fit:** one-off tasks that need no ongoing system.
 
 ## What I build
 
@@ -65,21 +65,21 @@ Monitoring, error alerts, fixes, and one improvement every month. Systems drift 
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">Step 1</div>
     <div style="font-size:1.15rem;font-weight:700;margin:0.35rem 0;">AI Ops Audit</div>
-    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">We map three workflows, estimate the hours each one costs, and agree a build plan. <strong>From $300</strong>, credited in full if you go ahead with a build.</div>
+    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">We map three workflows, estimate the hours each one costs, and agree a build plan. The fee is credited in full if you go ahead with a build.</div>
   </div>
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">Step 2</div>
     <div style="font-size:1.15rem;font-weight:700;margin:0.35rem 0;">Build Sprint</div>
-    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">A fixed job at a fixed price, built in two to three weeks, with one goal agreed up front. <strong>From $1,500.</strong></div>
+    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">A fixed job with a fixed quote, built in two to three weeks, with one goal agreed up front.</div>
   </div>
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">Step 3</div>
     <div style="font-size:1.15rem;font-weight:700;margin:0.35rem 0;">Support (optional)</div>
-    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">Monitoring, fixes and one improvement a month. <strong>From $500 a month.</strong></div>
+    <div style="font-size:0.9rem;opacity:0.8;line-height:1.55;">Monitoring, fixes and one improvement every month.</div>
   </div>
 </div>
 
-**Founding-client places:** I'm taking on my first agency builds at a reduced price in exchange for a written case study and honest before-and-after numbers. Ask about it on the call.
+**Founding-client places:** ask about it on the call.
 
 ## How I handle your clients' data
 

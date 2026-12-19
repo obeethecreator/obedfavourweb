@@ -32,7 +32,7 @@ That work showed me where the hours really go: the same research, the same repor
 
 ## How I work
 
-- **Small first.** Every engagement starts small, with a clear price, not a long contract.
+- **Small first.** Every engagement starts small, with a clear scope, not a long contract.
 - **One number.** We agree what a system has to improve before I build it.
 - **Your accounts, your ownership.** I build inside your tools, your logins stay with you, and you own everything.
 - **Honest proof.** Real numbers only, with credit to whose they are. If something is a sample or a reference build and not client work, I say so.
