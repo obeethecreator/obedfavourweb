@@ -1,5 +1,5 @@
 +++
-title = "AI Systems for Marketing Agencies"
+title = "AI Systems for Agencies and Founders"
 date = '2026-09-27T12:00:00+01:00'
 draft = false
 slug = "agencies"
@@ -8,7 +8,7 @@ showReadingTime = false
 showWordCount = false
 showAuthor = false
 showPagination = false
-description = "AI delivery systems for marketing agencies with 5 to 30 staff: an owner pipeline system, client reporting, content production and review management automation. Paid audit, fixed-scope build sprint, optional support retainer."
+description = "Book a free intro call about AI systems for agencies with 5 to 30 staff, founders and small teams: an owner pipeline system, client reporting, content production and review management automation. Paid audit, fixed-scope build sprint, optional support retainer."
 +++
 
 <div style="text-align:center;margin:1rem 0 2.5rem;">

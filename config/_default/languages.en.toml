@@ -2,19 +2,19 @@ disabled = false
 locale = "en"
 label = "English"
 weight = 1
-title = "Obed Favour | AI Automation for Marketing Agencies"
+title = "Obed Favour | AI Automation & YouTube Growth"
 [params]
   displayName = "EN"
   isoCode = "en"
   rtl = false
   dateFormat = "2 January 2006"
-  description = "I build the AI systems that let small marketing agencies deliver more client work without hiring: content engines, client reporting and review management, built on the right stack for your business and handed over."
+  description = "Obed Favour offers two services: AI & Automation, which builds AI systems that do your repetitive business work, and YouTube Growth, which helps the right people find your channel and become customers."
 
 [params.author]
   name = "Obed Favour"
   image = "avatar.jpg"
-  headline = "AI delivery systems for marketing agencies"
-  bio = "I build the AI systems that let small marketing agencies deliver more client work without hiring. Growth marketer first: grew Great Grace TV's YouTube channel from 3K to 67K+ subscribers and supported a $1.4M community-led raise at Ayoken. Now I build and run the automations I sell."
+  headline = "AI & Automation and YouTube Growth"
+  bio = "I build AI systems that do repetitive business work, and I help people grow on YouTube. Growth marketer first: grew Great Grace TV's YouTube channel from 3K to 67K+ subscribers and supported a $1.4M community-led raise at Ayoken. Now I build and run the automations I sell."
   links = [
     { github = "https://github.com/obeethecreator" },
     { instagram = "https://instagram.com/obeethecre8or" },
