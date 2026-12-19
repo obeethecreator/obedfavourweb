@@ -36,27 +36,8 @@
   [main.params]
     cta = true
 
-[[footer]]
-  name = "Home"
-  url = "/"
-  weight = 10
-
-[[footer]]
-  name = "Services"
-  pageRef = "services"
-  weight = 15
-
-[[footer]]
-  name = "Blog"
-  pageRef = "posts"
-  weight = 20
-
+# Footer = the main menu items (rendered first by layouts/partials/footer.html) plus these extras.
 [[footer]]
   name = "Books and guides"
   pageRef = "products"
-  weight = 25
-
-[[footer]]
-  name = "Contact"
-  url = "/consult/"
-  weight = 30
+  weight = 10
