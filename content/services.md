@@ -18,13 +18,13 @@ description = "Two ways to work with Obed Favour: AI & Automation (AI systems th
 <div class="tech-card door-card">
 <div class="door-kicker">AI &amp; Automation</div>
 <p class="door-promise">I build AI systems that do your repetitive business work for you: content, client reports, lead intake and review replies.</p>
-<p class="door-meta">For small marketing agencies, founders and small teams. Audit from $300.</p>
+<p class="door-meta">For small marketing agencies, founders and small teams. Start with a free intro call.</p>
 <a href="/ai-automation/" class="btn btn-secondary door-btn">See AI &amp; Automation</a>
 </div>
 <div class="tech-card door-card">
 <div class="door-kicker">YouTube Growth</div>
 <p class="door-promise">I help you grow a YouTube channel, and Shorts, so the right people find you and become customers.</p>
-<p class="door-meta">For creators, founders and businesses. Strategy call $249.</p>
+<p class="door-meta">For creators, founders and businesses. Start with a strategy call.</p>
 <a href="/youtube/" class="btn btn-secondary door-btn">See YouTube Growth</a>
 </div>
 </div>

@@ -9,7 +9,7 @@ showWordCount = false
 showAuthor = false
 showPagination = false
 showEdit = false
-description = "AI systems that do your repetitive business work for you: content, client reports, lead intake and review replies. For small marketing agencies, founders and small teams. Audit from $300, builds from $1,500."
+description = "AI systems that do your repetitive business work for you: content, client reports, lead intake and review replies. For small marketing agencies, founders and small teams. Start with a free intro call."
 +++
 
 <div class="track-intro">
@@ -53,27 +53,24 @@ Built on the right stack for your business, inside your own accounts, handed ove
 <div class="tech-card"><div class="track-step-num">Step 3</div><div class="track-card-title">Build and hand over</div><p>I build the system in two to three weeks. You approve it before it touches a client. Then you get written notes and a walkthrough.</p></div>
 </div>
 
-## Prices to start
+## Ways to work together
 
 <div class="track-grid">
 <div class="tech-card">
-<div class="track-price">From $300</div>
 <div class="track-card-title">AI Ops Audit</div>
-<p>A paid working session. Three jobs mapped, hours saved worked out, and a plan with a fixed price. The full fee is credited to your build if you go ahead.</p>
+<p>A paid working session. Three jobs mapped, hours saved worked out, and a plan with a fixed quote. The full fee is credited to your build if you go ahead.</p>
 </div>
 <div class="tech-card">
-<div class="track-price">From $1,500</div>
 <div class="track-card-title">Delivery Automation Sprint</div>
 <p>One system that takes a repeating job off your team, built in two to three weeks. For example client reports, a content pipeline, review replies, or a LinkedIn engine for the agency owner.</p>
 </div>
 <div class="tech-card">
-<div class="track-price">From $500 a month</div>
 <div class="track-card-title">Support retainer</div>
 <p>Tools change and systems drift. This covers checks, alerts, fixes and one improvement every month.</p>
 </div>
 </div>
 
-Starting a first agency build? Ask about founding client places on the call.
+Every project is quoted after the intro call, based on what you need. Starting a first agency build? Ask about founding client places on the call.
 
 ## Why trust me with it
 

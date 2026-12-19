@@ -9,7 +9,7 @@ showReadingTime = false
 showWordCount = false
 showAuthor = false
 showPagination = false
-description = "Book a call with Obed Favour: a free 30 minute intro call about AI & Automation, or a 60 minute YouTube strategy call ($249)."
+description = "Book a call with Obed Favour: a free 30 minute intro call about AI & Automation, or a 60 minute YouTube Growth strategy call."
 +++
 
 Two kinds of call. Pick the one that matches what you need.
@@ -23,7 +23,7 @@ Two kinds of call. Pick the one that matches what you need.
   </div>
   <div class="tech-card">
     <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.6;">YouTube Growth</div>
-    <div style="font-size:1.25rem;font-weight:700;margin:0.4rem 0;">60 minute strategy call · $249</div>
+    <div style="font-size:1.25rem;font-weight:700;margin:0.4rem 0;">YouTube Growth strategy call</div>
     <p style="font-size:0.95rem;opacity:0.85;line-height:1.6;">One to one, for creators, founders and businesses. What to talk about, how to hook viewers in the first seconds, and what to test first. Also the call for readers of <em>Built the Product. Now Get Customers.</em></p>
     <a href="https://selar.com/74i4823703" target="_blank" rel="noopener" class="btn btn-secondary">Book the strategy call</a>
   </div>

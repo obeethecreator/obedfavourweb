@@ -13,4 +13,6 @@ function closeShotLightbox() {
   document.getElementById('shot-lightbox').style.display = 'none';
 }
 document.addEventListener('keyup', function(e) { if (e.key === 'Escape') closeShotLightbox(); });
+// Images placed with the figure shortcode carry class shot-zoom (2026-12-19): open them in this lightbox at full size.
+document.addEventListener('click', function(e) { var img = e.target.closest && e.target.closest('img.shot-zoom'); if (img) { e.preventDefault(); openShotLightbox(img.currentSrc || img.src, img.alt); } });
 </script>
