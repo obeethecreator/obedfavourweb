@@ -1,32 +1,40 @@
+# Two service tracks (2026-12-19): AI & Automation and YouTube Growth.
+# Everything else is shared. Max 6 main items, Book a Call last as the CTA button.
+# "For Agencies" (/agencies/) and "Services" (/services/) left the menu but both URLs stay live:
+# /agencies/ is the intro-call form behind AI & Automation, /services/ is the two-door chooser.
+# "Guide" (/products/) left the menu: it is a paid products page, not a free guide; it is linked from /youtube/ and the footer.
+
 [[main]]
-  name = "For Agencies"
-  pageRef = "agencies"
+  name = "AI & Automation"
+  pageRef = "ai-automation"
   weight = 10
 
 [[main]]
-  name = "Services"
-  pageRef = "services"
+  name = "YouTube Growth"
+  pageRef = "youtube"
   weight = 20
 
 [[main]]
   name = "Portfolio"
   pageRef = "portfolio"
-  weight = 25
+  weight = 30
 
 [[main]]
   name = "Blog"
   pageRef = "posts"
-  weight = 30
+  weight = 40
 
 [[main]]
   name = "About"
   pageRef = "about"
-  weight = 40
+  weight = 50
 
 [[main]]
-  name = "Guide"
-  pageRef = "products"
-  weight = 60
+  name = "Book a Call"
+  url = "/consult/"
+  weight = 90   # rendered last, as the CTA button (params.cta), after the search/theme icons
+  [main.params]
+    cta = true
 
 [[footer]]
   name = "Home"
@@ -34,18 +42,21 @@
   weight = 10
 
 [[footer]]
+  name = "Services"
+  pageRef = "services"
+  weight = 15
+
+[[footer]]
   name = "Blog"
   pageRef = "posts"
   weight = 20
 
 [[footer]]
-  name = "Contact"
-  url = "/agencies/#call"
-  weight = 30
+  name = "Books and guides"
+  pageRef = "products"
+  weight = 25
 
-[[main]]
-  name = "Book a Call"
-  url = "/agencies/#call"
-  weight = 90   # rendered last, as the CTA button (params.cta), after the search/theme icons
-  [main.params]
-    cta = true
+[[footer]]
+  name = "Contact"
+  url = "/consult/"
+  weight = 30

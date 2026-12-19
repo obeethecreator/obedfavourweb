@@ -1,37 +1,25 @@
----
-title: "Portfolio"
-description: "Real automation systems I built and run: a LinkedIn autopilot that checks its own work, enquiries that file themselves, a private trading dashboard, and a review engine for multi location businesses. Plus the growth work behind 10 million YouTube views and a $1.4M raise."
-showDate: false
-showAuthor: false
-showReadingTime: false
-showWordCount: false
-showPagination: false
-showEdit: false
----
++++
+title = "Portfolio"
+date = '2026-05-16T14:09:00+01:00'
+lastmod = '2026-12-19T12:00:00+01:00'
+draft = false
+showDate = false
+showAuthor = false
+showReadingTime = false
+showWordCount = false
+showPagination = false
+showEdit = false
+description = "Real work in two parts: AI and automation systems I built and run (LinkedIn autopilot, enquiries that file themselves, failure alerts, a review engine reference build), and YouTube growth results for Great Grace TV: 10M+ views and 67K+ subscribers."
++++
 
-<div style="text-align:center;margin:2rem 0;">
-<div style="font-size:2.2rem;font-weight:700;margin-bottom:0.5rem;">Systems I run, not slides.</div>
-<p style="font-size:1.05rem;opacity:0.8;max-width:600px;margin:0 auto;">Every build below is real and running. The workflow screenshots come from my own n8n. Ledgerline uses sample data, so my real results stay private. Where something is a reference build and not client work, it says so.</p>
-</div>
+<p class="track-lead" style="text-align:center;">Real work in two parts: AI systems I built and run, and YouTube growth results.</p>
+<p class="pf-jump"><a href="#ai-builds">AI &amp; Automation builds</a><span aria-hidden="true"> · </span><a href="#youtube-results">YouTube results</a></p>
 
-<div style="text-align:center;margin:1.5rem 0 2.5rem;">
-<a href="/agencies/#call" class="btn btn-primary">Book a 30 Minute Intro Call →</a>
-</div>
+<h2 id="ai-builds">AI &amp; Automation builds</h2>
 
-## Systems I built and run myself
-
-Most businesses lose money in the same few places: leads that go cold, work done twice, and problems nobody hears about until it is too late. Each system below plugs one of those leaks. I built them for my own business first, so I know they hold up. Now I build them for agencies and founders, on whatever stack fits: n8n, Cloudflare Workers, the Notion API, Telegram bots, OpenAI models and the tools you already use.
+Each system plugs a common leak: leads that go cold, work done twice, or problems nobody hears about in time. I built them for my own business first, so I know they hold up. The workflow screenshots come from my own n8n.
 
 <div class="pf-grid">
-<div class="pf-card pf-wide">
-<figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom pf-fill" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
-<div class="pf-title">Ledgerline: a trading journal that enforces your rules <span class="pf-tag">Case study</span></div>
-<div class="pf-line"><strong>The problem:</strong> Traders cannot prove they followed their process. Journals can be edited quietly, and nothing checks the rules when a trade is logged.</div>
-<div class="pf-line"><strong>What I built:</strong> Per account rules checked at the moment of logging, a worldwide instrument library, and a web dashboard plus a Telegram bot writing to one record.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets as the system of record, OpenAI for plain language parsing, versioned rules and tagged releases with backups.</div>
-<div class="pf-cta-row"><a class="pf-cta" href="/posts/ledgerline-case-study/" aria-label="Read the case study: Ledgerline">Read the case study<svg class="pf-cta-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-</div>
-
 <div class="pf-card pf-wide">
 <div class="pf-thumbs">
 <figure class="pf-shot"><img src="/portfolio/automation/autopilot-late-slot-guard.jpg" width="740" height="408" alt="Autopilot late-slot guard: Start Jitter, Guard Decision and the skipped-slot notice" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Late slot guard</figcaption></figure>
@@ -39,29 +27,30 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <figure class="pf-shot"><img src="/portfolio/automation/autopilot-approval-gate.jpg" width="667" height="408" alt="Autopilot approval gate: Telegram approval before Publish to LinkedIn" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Approval gate</figcaption></figure>
 </div>
 <figure class="pf-shot pf-overview"><img src="/portfolio/automation/autopilot-overview.jpg" width="1474" height="310" alt="Scheduled LinkedIn Autopilot workflow in n8n" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>The whole Autopilot, from schedule to publish</figcaption></figure>
-<div class="pf-title">LinkedIn Autopilot: a posting habit that survives your busiest week</div>
-<div class="pf-line"><strong>The problem:</strong> Posting on LinkedIn works until you get busy. Then the habit breaks, and the momentum goes with it.</div>
-<div class="pf-line"><strong>What I built:</strong> A system that prepares a post for me twice a day, Monday to Saturday. It asks me for a topic, researches it and writes the draft in my voice. Then it checks that draft against my voice automatically, and the version that passes lands in my Telegram for a yes or no.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> An n8n workflow with an AI voice checker that retries up to 5 times per slot. A late slot guard skips any post that fires more than 45 minutes late, so a stale post never goes out at the wrong hour. Nothing reaches LinkedIn until I tap Approve.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-title">LinkedIn Autopilot: posts that keep going in your busiest week</div>
+<div class="pf-line"><span class="pf-label">Problem</span>Posting on LinkedIn works until you get busy. Then the habit breaks.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A system that gets a post ready for me twice a day, Monday to Saturday, written in my voice.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>It asks me for a topic, writes a draft and checks it against my voice. The draft that passes comes to my Telegram, and nothing posts until I tap Approve.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>An n8n workflow with an AI voice checker that retries up to 5 times per slot. A late slot guard skips any post that fires more than 45 minutes late, so a stale post never goes out at the wrong hour.</p></details>
 </div>
 
 <div class="pf-card">
 <figure class="pf-shot"><img src="/portfolio/automation/linkedin-chat-agent.jpg" width="976" height="408" alt="LinkedIn AI Posting Agent chat workflow in n8n" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"></figure>
 <div class="pf-title">LinkedIn AI Posting Agent: turn a passing thought into a post</div>
-<div class="pf-line"><strong>The problem:</strong> Good ideas show up in the middle of the day and are gone by the time you sit down to write.</div>
-<div class="pf-line"><strong>What I built:</strong> A Telegram bot. I send it a thought, a photo or a voice note. It researches the idea, drafts a post in my voice and revises it until I am happy.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> It cannot publish by accident. Posting needs a final "this cannot be undone" confirmation in Telegram.</div>
+<div class="pf-line"><span class="pf-label">Problem</span>Good ideas show up in the middle of the day and are gone by the time you sit down to write.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A Telegram bot that turns a thought, a photo or a voice note into a post in my voice.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>I send it an idea. It researches it, writes a draft and changes it until I am happy.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>It cannot publish by accident. Posting needs a final "this cannot be undone" confirmation in Telegram.</p></details>
 <div class="pf-cta-row"><a class="pf-cta" href="/posts/linkedin-ai-posting-agent-case-study/" aria-label="Read the case study: LinkedIn AI Posting Agent">Read the case study<svg class="pf-cta-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </div>
 
 <div class="pf-card">
 <figure class="pf-shot"><img src="/portfolio/automation/research-topic-scoring.jpg" width="1006" height="408" alt="Research Topic workflow in n8n: news and trends feeds scored by AI" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"></figure>
 <div class="pf-title">Topic research that does the reading for you</div>
-<div class="pf-line"><strong>The problem:</strong> Finding something worth saying can eat an hour of reading before you write a word.</div>
-<div class="pf-line"><strong>What I built:</strong> It pulls fresh news and search trends on a topic, has AI score every item, and hands the writing step only the best sources, with real names and links.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> Google News and Google Trends go in, up to 20 items get scored and the top 6 are kept. Any source without a real publication name is dropped, so nothing is credited to "Markets" or a bare web address.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>Finding something worth saying can take an hour of reading before you write a word.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A research step that finds fresh news and trends on a topic and keeps only the best sources.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>AI scores every item it finds. The writing step only gets the top sources, with real names and links.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>Google News and Google Trends go in, up to 20 items get scored and the top 6 are kept. Any source without a real publication name is dropped, so nothing is credited to "Markets" or a bare web address.</p></details>
 </div>
 
 <div class="pf-card pf-wide">
@@ -103,33 +92,31 @@ Most businesses lose money in the same few places: leads that go cold, work done
 </svg>
 </div>
 <div class="pf-title">Website enquiries that file themselves</div>
-<div class="pf-line"><strong>The problem:</strong> An enquiry that sits in an inbox goes cold. Copying it into a CRM by hand means some never make it.</div>
-<div class="pf-line"><strong>What I built:</strong> When someone fills in the intro call form on this site, a row is created in my Notion pipeline, scored and routed to its next step, and I get a Telegram ping. It runs around the clock, off my own machine.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> The form posts to a Cloudflare Worker, which checks for spam and maps the fields. Every enquiry lands with Source set to Website and Stage set to New. A honeypot, a hidden field only bots fill in, turns spam away before it reaches the pipeline.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>An enquiry that sits in an inbox goes cold. Copying it into a CRM by hand means some never make it.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>When someone fills in the intro call form on this site, it lands in my Notion pipeline and I get a Telegram message.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>Each enquiry is scored and sent to its next step automatically. It runs day and night, off my own computer.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>The form posts to a Cloudflare Worker, which checks for spam and maps the fields. Every enquiry lands with Source set to Website and Stage set to New. A honeypot, a hidden field only bots fill in, turns spam away before it reaches the pipeline.</p></details>
 </div>
 
 <div class="pf-card">
 <figure class="pf-shot"><img src="/portfolio/automation/error-alert.jpg" width="460" height="254" alt="Shared error alert workflow in n8n" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"></figure>
 <div class="pf-title">Failure alerts: know the moment something breaks</div>
-<div class="pf-line"><strong>The problem:</strong> Automations fail quietly. You find out a week later, after the damage is done.</div>
-<div class="pf-line"><strong>What I built:</strong> A shared safety net. When any run fails, I get a Telegram message straight away.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> One shared n8n error workflow. The alert names the workflow, the exact step, the error and the run ID, so I can fix it without hunting. It is wired into the LinkedIn Autopilot.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>Automations fail quietly. You find out a week later, after the damage is done.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A shared safety net for my systems.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>When any run fails, I get a Telegram message straight away that says what broke and where.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>One shared n8n error workflow. The alert names the workflow, the exact step, the error and the run ID, so I can fix it without hunting. It is wired into the LinkedIn Autopilot.</p></details>
 </div>
 
 <div class="pf-card">
 <div class="pf-title">Blog production with a human sign off</div>
-<div class="pf-line"><strong>The problem:</strong> Publishing every week means research, drafting, formatting and checks, and an AI draft can go live without anyone reading it.</div>
-<div class="pf-line"><strong>What I built:</strong> A weekly run that researches keywords, drafts the article, formats it to the site template and runs a full build of the site.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> Nothing publishes until I approve the article by name. The gate exists because an early version published unreviewed, so I fixed it by design, not by promising to be careful.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>Publishing every week takes research, writing and checks, and an AI draft can go live without anyone reading it.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A weekly run that researches keywords, drafts the article and checks the whole site still builds.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>Nothing publishes until I approve the article by name.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>The approval gate exists because an early version published unreviewed. I fixed it by design, not by promising to be careful.</p></details>
+</div>
 </div>
 
-
-</div>
-
-## Reference build: ready to deploy
+### Reference build
 
 <div class="pf-grid">
 <div class="pf-card pf-wide">
@@ -139,68 +126,52 @@ Most businesses lose money in the same few places: leads that go cold, work done
 <figure class="pf-shot"><img src="/portfolio/automation/re-manager-alert.jpg" width="1474" height="367" alt="Reputation Engine: Manager Alert workflow in n8n" loading="lazy" decoding="async" class="nozoom" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Manager alert</figcaption></figure>
 </div>
 <div class="pf-title">Reputation and Feedback Intelligence Engine <span class="pf-tag">Reference build</span></div>
-<div class="pf-line">A complete system I built from start to finish in n8n and tested live, ready to deploy for an agency's multi location clients.</div>
-<div class="pf-line"><strong>The problem:</strong> A business with many locations hears about an unhappy customer too late, and replies come back slow and inconsistent.</div>
-<div class="pf-line"><strong>What I built:</strong> Every customer reply is read by AI and scored for mood, seriousness and how sure the AI is. Fixed rules then send it down one of four paths: ready to post, private follow up, escalate, or hand to a human when the AI is not confident. Unhappy customers get a personal draft reply for staff to approve.</div>
-<div class="pf-line pf-proof"><strong>Under the hood:</strong> Escalations alert the branch manager by email and Telegram. A draft is never sent to a customer automatically. It passed a live end to end test, 5 out of 5.</div>
-<div class="pf-cta-row"><span class="pf-soon">Write up coming soon</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>A business with many locations hears about an unhappy customer too late, and replies are slow and uneven.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>A complete system I built from start to finish and tested live, ready to set up for an agency's clients with many locations. It is not client work.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>AI reads every customer reply and scores it. Clear rules then send it one of four ways: ready to post, private follow up, escalate, or hand to a person. Unhappy customers get a draft reply for staff to approve.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>Built in n8n. Each reply is scored for mood, seriousness and how sure the AI is; low confidence goes to a human. Escalations alert the branch manager by email and Telegram. A draft is never sent to a customer automatically. It passed a live end to end test, 5 out of 5.</p></details>
 </div>
 </div>
 
-## Growth work before automation
-
-Before I built automations, I was a growth marketer. That is why my systems aim at pipeline and delivery, not automation for its own sake.
-
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem 0;">
-<div class="tech-card" style="text-align:center;"><div style="font-size:28px;font-weight:600;" data-target="10.3M+">0</div><div style="font-size:12px;opacity:0.6;margin-top:6px;">views, Great Grace TV</div></div>
-<div class="tech-card" style="text-align:center;"><div style="font-size:28px;font-weight:600;" data-target="67K+">0</div><div style="font-size:12px;opacity:0.6;margin-top:6px;">subscribers, Great Grace TV</div></div>
-<div class="tech-card" style="text-align:center;"><div style="font-size:28px;font-weight:600;" data-target="73.7M">0</div><div style="font-size:12px;opacity:0.6;margin-top:6px;">impressions, Great Grace TV</div></div>
-<div class="tech-card" style="text-align:center;"><div style="font-size:28px;font-weight:600;" data-target="$1.4M">0</div><div style="font-size:12px;opacity:0.6;margin-top:6px;">raise supported, Ayoken</div></div>
+<div class="pf-section-cta">
+<p>Want a system like these for your business?</p>
+<a href="/agencies/#call" class="btn btn-primary">Book an intro call</a>
 </div>
 
-### Great Grace TV: from 3,000 subscribers to over 10 million views
+### Personal project
 
-As Social Media Growth Marketer at Great Grace TV, I took the channel from 3,000 subscribers to **10.3M+ lifetime views, 67K+ subscribers and 1.3M watch hours**.
-
-{{< figure src="/portfolio/GGM_proof_1.png" alt="YouTube analytics showing 10.3M views, 1.3M watch hours, 67.3K subscribers" >}}
-
-It was not luck. It was a funnel. **73.7M impressions** (the number of times the channel was shown to people) became 4.8M views, which became 755.5K hours watched. Every stage was engineered: the thumbnail won the click, the hook held the view, and the content earned the return.
-
-{{< figure src="/portfolio/GGM_proof_2.png" alt="YouTube impressions funnel: 73.7M impressions, 6.6% CTR, 4.8M views, 9:23 average view duration" >}}
-
-### Other channels I have grown
-
-The same method, tested across very different niches, from brand new channels to established ones.
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:1.5rem 0;">
-<div style="border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1.25rem;">
-{{< figure src="/portfolio/proof_3.png" alt="YouTube analytics showing 724K views and 6.7K subscribers" >}}
-<div style="font-size:24px;font-weight:600;margin-top:10px;">724K+ views</div>
-<div style="font-size:13px;opacity:0.7;">6.7K subscribers, 118K watch hours</div>
-<div style="font-size:13px;opacity:0.9;margin-top:6px;">Grown from zero in about 13 months</div>
-</div>
-<div style="border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1.25rem;">
-{{< figure src="/portfolio/proof_4.png" alt="YouTube analytics showing 593K views and 2.1K subscribers" >}}
-<div style="font-size:24px;font-weight:600;margin-top:10px;">593K+ views</div>
-<div style="font-size:13px;opacity:0.7;">2.1K subscribers, 32.5K watch hours</div>
-<div style="font-size:13px;opacity:0.9;margin-top:6px;">Grown organically from scratch</div>
-</div>
-<div style="border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1.25rem;">
-{{< figure src="/portfolio/proof_5.png" alt="YouTube analytics showing 21K views and 1.3K subscribers" >}}
-<div style="font-size:24px;font-weight:600;margin-top:10px;">21K views</div>
-<div style="font-size:13px;opacity:0.7;">1.3K subscribers in year one</div>
-<div style="font-size:13px;opacity:0.9;margin-top:6px;">The system working in real time</div>
+<div class="pf-grid">
+<div class="pf-card pf-wide">
+<figure class="pf-shot"><img src="/posts/ledgerline-case-study/ledgerline-01-dashboard.webp" width="1600" height="836" alt="Ledgerline dashboard with sample data: balance, drawdown buffer, win rate and rule adherence" loading="lazy" decoding="async" class="nozoom pf-fill" onclick="openShotLightbox(this.src,this.alt)"><figcaption>Dashboard (sample data)</figcaption></figure>
+<div class="pf-title">Ledgerline: a trading journal that enforces your rules <span class="pf-tag">Personal project (sample data)</span></div>
+<div class="pf-line"><span class="pf-label">Problem</span>Traders cannot prove they followed their plan. Journals can be edited quietly, and nothing checks the rules when a trade is logged.</div>
+<div class="pf-line"><span class="pf-label">What I built</span>My own trading journal, with a web dashboard and a Telegram bot that write to one record.</div>
+<div class="pf-line"><span class="pf-label">How it works</span>Each account has its own rules, and they are checked the moment a trade is logged. The screens here use sample data, so my real results stay private.</div>
+<details class="pf-tech"><summary>Technical details</summary><p>Self hosted n8n in Docker on WSL2, Cloudflare Tunnel and Access, Google Sheets as the system of record, OpenAI for plain language parsing, versioned rules and tagged releases with backups.</p></details>
+<div class="pf-cta-row"><a class="pf-cta" href="/posts/ledgerline-case-study/" aria-label="Read the case study: Ledgerline">Read the case study<svg class="pf-cta-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </div>
 </div>
 
+<h2 id="youtube-results">YouTube results</h2>
 
-### Ayoken: community that supported a $1.4M raise
+Before I built automations, I was a growth marketer. These numbers come from channels and communities I grew for others, and each one is credited.
 
-Growth is not only YouTube. At Ayoken, a Web3 NFT marketplace, I built the Discord and Telegram communities from scratch, grew Twitter by 50% and drove community led acquisition that contributed to a **$1.4M preseed raise**.
+<div class="proof-band proof-band-page">
+<div class="tech-card stat-card"><div class="stat-value">10M+</div><div class="stat-label">views, Great Grace TV</div></div>
+<div class="tech-card stat-card"><div class="stat-value">67K+</div><div class="stat-label">subscribers, Great Grace TV</div></div>
+<div class="tech-card stat-card"><div class="stat-value">73M+</div><div class="stat-label">impressions, Great Grace TV</div></div>
+<div class="tech-card stat-card"><div class="stat-value">$1.4M</div><div class="stat-label">raise supported, Ayoken</div></div>
+</div>
 
+**Great Grace TV.** As Social Media Growth Marketer, I grew Great Grace TV's channel from 3,000 to 67K+ subscribers and 10M+ organic views. YouTube showed its videos 73M+ times. The thumbnail won the click, the hook held the view, and the content brought people back.
 
-<div style="background:linear-gradient(135deg,#0F1C2E 0%,#1A3A5C 100%);border-radius:12px;padding:2.5rem 2rem;margin:3rem 0;text-align:center;">
-<h2 style="color:#fff;font-size:1.6rem;font-weight:700;margin-bottom:0.5rem;">Want one of these for your agency?</h2>
-<p style="color:#a8c4e8;font-size:1rem;line-height:1.6;max-width:460px;margin:0 auto 1.5rem;">Book a 30 minute intro call. We will look at where your team's hours go and which system would pay for itself first.</p>
-<a href="/agencies/#call" style="display:inline-block;background:#2E75B6;color:#fff;padding:14px 32px;border-radius:6px;font-size:15px;font-weight:500;text-decoration:none;">Book a 30 Minute Intro Call</a>
+{{< figure src="/portfolio/GGM_proof_2.png" alt="Great Grace TV YouTube funnel: impressions, click rate, views and average view duration" >}}
+
+**Ayoken.** At Ayoken, a Web3 NFT marketplace, I built the Discord and Telegram communities from scratch and led community growth that supported a **$1.4M pre-seed raise**.
+
+The full story, and how I can help your channel, is on the [YouTube Growth page](/youtube/).
+
+<div class="pf-section-cta">
+<p>Want the right people to find you on YouTube?</p>
+<a href="/consult/" class="btn btn-primary">Book a strategy call</a>
 </div>
