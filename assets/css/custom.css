@@ -278,12 +278,12 @@ body.max-w-7xl {
   object-fit: cover;
 }
 .site-actions { margin-left: auto; display: flex; align-items: center; min-width: 0; }
-/* Desktop nav from 1024px only: 6 links + search + theme + CTA need ~830px plus the
-   wordmark, so between 768 and 1023px it overflowed the viewport. Below 1024px the
-   mobile bar is used, with the CTA kept visible in the bar where it fits. */
+/* Desktop nav from 1200px only (was 1024px until 2026-12-27): 7 links + search + theme + CTA
+   need ~920px plus the wordmark, so at 1024px the CTA ran ~120px past the viewport. Below
+   1200px the mobile bar is used, with the CTA kept visible in the bar where it fits. */
 .site-show-desktop { display: none; }
 .site-show-mobile { display: flex; }
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .site-show-desktop { display: flex; }
   .site-show-mobile { display: none; }
 }
@@ -597,8 +597,8 @@ section div[style*="font-size: clamp(2rem"] {
 /* Header background layer measured 1px wider than its parent; pin it to the parent's width */
 #menu-blur { left: 0 !important; right: auto !important; width: 100% !important; }
 
-/* Mobile bar (below 1024px): tighter gap between wordmark and tools */
-@media (max-width: 1023px) { .site-bar { gap: 12px; } }
+/* Mobile bar (below 1200px): tighter gap between wordmark and tools */
+@media (max-width: 1199px) { .site-bar { gap: 12px; } }
 
 /* Small phones: 16px gutters; below 360px drop the wordmark avatar so search + theme + menu
    (3 x 44px) still fit beside the name at 320px */
@@ -929,3 +929,4 @@ html.cta-hidden .pf-cta, html.cta-hidden .pf-cta::after { animation-play-state: 
 @media (max-width: 767px) { .proof-grid { grid-template-columns: 1fr; } .proof-grid-thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .proof-grid-thumbs .pf-shot::before { content: "Enlarge"; }
 img.shot-zoom { cursor: zoom-in; }
+.product-text { font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin: 0 !important; }

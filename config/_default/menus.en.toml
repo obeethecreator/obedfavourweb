@@ -1,8 +1,8 @@
 # Two service tracks (2026-12-19): AI & Automation and YouTube Growth.
-# Everything else is shared. Max 6 main items, Book a Call last as the CTA button.
+# Everything else is shared. Main items, Book a Call last as the CTA button.
 # "For Agencies" (/agencies/) and "Services" (/services/) left the menu but both URLs stay live:
 # /agencies/ is the intro-call form behind AI & Automation, /services/ is the two-door chooser.
-# "Guide" (/products/) left the menu: it is a paid products page, not a free guide; it is linked from /youtube/ and the footer.
+# /products/ is back in the menu as "Digital Products" (2026-12-27, Obee's request).
 
 [[main]]
   name = "AI & Automation"
@@ -18,6 +18,11 @@
   name = "Portfolio"
   pageRef = "portfolio"
   weight = 30
+
+[[main]]
+  name = "Digital Products"
+  pageRef = "products"
+  weight = 35
 
 [[main]]
   name = "Blog"
@@ -36,8 +41,5 @@
   [main.params]
     cta = true
 
-# Footer = the main menu items (rendered first by layouts/partials/footer.html) plus these extras.
-[[footer]]
-  name = "Books and guides"
-  pageRef = "products"
-  weight = 10
+# Footer = the main menu items (rendered by layouts/partials/footer.html) plus any [[footer]] extras.
+# None right now: /products/ moved into the main menu as "Digital Products" (2026-12-27).
