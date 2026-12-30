@@ -58,11 +58,9 @@ I grew Great Grace TV's YouTube channel from 3,000 to 67,000+ subscribers and 10
 
 You sell something real, you're willing to be on camera, and you want a system instead of another random upload. If you want overnight virality or bought subscribers, I'm the wrong person.
 
-## Investment
+## Before we start
 
-**$2,000 a month**
-
-I don't promise subscriber or revenue numbers. Anyone who does is guessing with your money. We agree what to track before we start, and you see it every month.
+I don't promise subscriber or revenue numbers. Anyone who does is guessing with your money. We agree what to track first, and you see it every month. You get your quote after the fit call.
 
 ## Questions founders ask
 

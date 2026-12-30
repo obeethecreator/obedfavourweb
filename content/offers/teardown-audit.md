@@ -52,12 +52,10 @@ Guessing means another month of videos or manual work, hoping it improves. Knowi
 
 I grew Great Grace TV's YouTube channel from 3,000 to 67,000+ subscribers and 10M+ views while working there. Today I build automation systems and run my own business on them. [See the portfolio](/portfolio/).
 
-## Investment
+## Your quote
 
-**$300**
+Send the link or describe the workflow, and I'll reply with the quote before any work starts.
 
-Credited to your first month if you sign up for a retainer.
-
-Send the link. Let's find what's in the way.
+Let's find what's in the way.
 
 <a href="mailto:hello@obedfavour.com?subject=Teardown%20audit" class="btn btn-primary">Email me to start</a>

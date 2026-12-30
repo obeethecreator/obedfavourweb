@@ -56,11 +56,9 @@ I built a LinkedIn posting agent for my own business, with a voice check and my 
 
 You have real experience to share and you'll give a few minutes to approving drafts. If you want posts invented about results you never got, I don't do that.
 
-## Investment
+## Before we start
 
-**$1,000 setup, then $750 a month**
-
-I don't promise follower or lead numbers. I build the system that keeps you visible, in your own words.
+I don't promise follower or lead numbers. I build the system that keeps you visible, in your own words. You get your quote after the intro call.
 
 ## Questions founders ask
 

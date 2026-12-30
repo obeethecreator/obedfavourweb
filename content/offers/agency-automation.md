@@ -58,11 +58,9 @@ The system lives inside your accounts wherever possible, so your logins stay wit
 
 You run a marketing agency, the same job eats your team's time every week, and you want margin instead of another tool subscription. A one off task that never repeats doesn't need this.
 
-## Investment
+## Your quote
 
-**$2,000 build, then $1,000 a month**
-
-The quote is confirmed after the intro call. AI and tool subscriptions are billed to your own accounts.
+I confirm it after the intro call, once we know the job. AI and tool subscriptions are billed to your own accounts.
 
 ## Questions owners ask
 
