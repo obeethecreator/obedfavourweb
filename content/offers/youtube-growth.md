@@ -22,7 +22,7 @@ showEdit = false
 
 <div class="track-intro">
 <p class="track-lead">Turn your founder channel into a way customers find you.</p>
-<a href="/consult/" class="btn btn-primary">Book a strategy call</a>
+<a href="mailto:hello@obedfavour.com?subject=YouTube%20fit%20call" class="btn btn-primary">Book a free fit call</a>
 </div>
 
 ## What you get
@@ -50,4 +50,4 @@ I don't promise subscriber or revenue numbers. We agree what to track before we 
 
 Before automation I was a growth marketer. I grew Great Grace TV's YouTube channel from 3,000 to 67,000+ subscribers and 10M+ views while working there. [See the proof](/youtube/).
 
-<a href="/consult/" class="btn btn-primary">Book a strategy call</a>
+<a href="mailto:hello@obedfavour.com?subject=YouTube%20fit%20call" class="btn btn-primary">Book a free fit call</a>
